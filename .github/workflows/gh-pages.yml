@@ -11,13 +11,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Checkout the code
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: public-edition
           path: code
 
       # Checkout the doc
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: master
           path: doc
